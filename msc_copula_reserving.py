@@ -1,10 +1,3 @@
-"""
-Appendix III: Project Implementation Script
-Copula-Based Claims Reserving & IFRS 17 Risk Adjustment Modeling
-(Motor Private & Motor Commercial Run-Off Triangles, 2018-2024)
-
-"""
-
 # %%
 import chainladder as cl
 import pandas as pd
